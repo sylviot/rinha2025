@@ -1,0 +1,16 @@
+@rinha2025_HostAddress = http://localhost:9999
+
+POST {{rinha2025_HostAddress}}/payments
+Content-Type: application/json
+
+{
+    "correlationId": "{{$guid}}",
+    "amount": 19.90
+}
+
+###
+
+GET {{rinha2025_HostAddress}}/payments-summary?from=2025-01-01T00:00:00.000000Z&to=2999-12-31T23:59:59.999999Z
+Accept: application/json
+
+###
